@@ -128,11 +128,10 @@ def get_model_info():
     """Get model information."""
     return {
         'model_type': 'LinearRegression',
-        'training_date': '2024-01-15',
+        'training_date': '2025-09-21',
         'performance_metrics': {
-            'r2': 0.87,
-            'rmse': 7.2,
-            'mae': 5.8
+            'r2': 0.906,
+            'rmse': 3.51
         },
         'features_used': [
             'Injection_Temperature', 'Injection_Pressure', 'Cycle_Time',
